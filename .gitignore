@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Executable files
+*.exe
+*.dll
+
+# VSCode
+.vscode/
+
+# venv
+venv/
+.env/
+
+# v2ray folder
+zz_v2rayN-With-Core-SelfContained/
+
+# 
+.env
+*.session
+*.db
+*.rp
+*.rbs
+
+# secrets
+config.py
+
+# Build
+dist/
+build/
+
+# os
+.DS_Store
+Thumbs.db
