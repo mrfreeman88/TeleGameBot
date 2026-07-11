@@ -15,6 +15,7 @@ __pycache__/
 # venv
 venv/
 .env/
+.venv/
 
 # v2ray folder
 zz_v2rayN-With-Core-SelfContained/
